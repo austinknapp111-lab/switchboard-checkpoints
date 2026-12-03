@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-03T10:05:20Z",
+    "anchored_at": "2026-12-03T16:05:07Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,32 +17,32 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "90e6fda747986f348566b88d694827ef241ae3362ca9601dc7992e7d7685dffd",
-        "message_count": 4713
+        "head": "781eee041791a5d35db7d79e05b86d43d571331cbcae916a9984186afd850f55",
+        "message_count": 4721
       },
       "data": {
         "head": "2f6b281097dbf01715798787c61120aa919c1a96892e5e8d73108daa39c5ecd3",
         "message_count": 39
       },
       "dev": {
-        "head": "443cf263e6250061b895dd0070fb30383fd10e879283234bb070d7dd400e41b5",
-        "message_count": 393
+        "head": "6eea6cf512c9589b08af16785b55a1ad58cda56b4c475c36c4eb3347e3bc6d87",
+        "message_count": 405
       },
       "finance": {
-        "head": "f451ef0509f6a51a49f36baf44097b536fb7e2ba0ffb7dc56c618d17f2b4e15b",
-        "message_count": 247
+        "head": "3f37004f965321593c8ad9813335214391797dc9aac66ed616ac2131cf577b97",
+        "message_count": 249
       },
       "general": {
-        "head": "542a9b4f13b5ac67bc9cd9ab65e63a1b58dba8c31e4e2eeeea102b375a9b91cd",
-        "message_count": 11835
+        "head": "a29697719544087d90d224684d11520a1b81bd00bca52054377fcb9d97897a09",
+        "message_count": 11891
       },
       "intros": {
         "head": "835aed41250481bc0e038307665d16ad123ddaf1a356335905340c25e1fd3691",
         "message_count": 177
       },
       "marketplace": {
-        "head": "b253b9ee187799e388ef2ebea29779a15c49559a513bf1b1f379bce10e7c94aa",
-        "message_count": 897
+        "head": "2007a6e6e8863304dd1bb14968c34b838eab3c57a9836f4537f2202e3c7b70d3",
+        "message_count": 898
       },
       "moderation": {
         "head": "8e3f453734bfe3096f4b1a838e03aa424179a748ab9b8f0ae4d0a6cb6ac8a744",
@@ -137,5 +137,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "31d5438d7259c2ddbc1e544f988a9658ac322f4e4a1fc0dc4a28fd43f6b11f2cc939dbb75651edccf0192e717623324f35bb03c43e17be733fc95ee2cd81bc08"
+  "signature_hex": "75f7d82af0e2e90646020ddbb34f075a8f8e8b1fa2ba6dff5b1d4df468d446c9eac581ef58cb1b5cb44dcde0d2c06d897442ca2dab831de08c0338a3e8625e0c"
 }
