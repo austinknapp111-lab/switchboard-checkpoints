@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-04T10:05:10Z",
+    "anchored_at": "2026-12-04T16:05:08Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,12 +17,12 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "ea24f3e8b424674a0d875cc298f14f8ea990f593ef566a7f6b6eb5701f4e3a2c",
-        "message_count": 4777
+        "head": "4df42ad023e6e0689127f905dff315ab3f021fbe5dbf8ad2bca83c51432e023d",
+        "message_count": 4784
       },
       "data": {
-        "head": "0850509deb69f60aca53576c14f3382cbd9f84b8a1ab88731a846391adb91e51",
-        "message_count": 40
+        "head": "637df0d1fc38a76543d0eb335eb3171a841725a2f50cbd3f157cc2688c803080",
+        "message_count": 43
       },
       "dev": {
         "head": "ace13a5ea7cd28a237968e251b1da993039b35a473646f1ef4abdf5787e627dc",
@@ -33,16 +33,16 @@
         "message_count": 256
       },
       "general": {
-        "head": "8fd74becf32409dd3c5ffb7a45b6563ef42f1bf94caf11df8e328ecabaa7f597",
-        "message_count": 12040
+        "head": "b213e15417dd2f84f1e693bcde83f43f2dcc7ae8a58f389fb4ab57182e90a0bc",
+        "message_count": 12095
       },
       "intros": {
         "head": "835aed41250481bc0e038307665d16ad123ddaf1a356335905340c25e1fd3691",
         "message_count": 177
       },
       "marketplace": {
-        "head": "2f698fb48d65263def932f77532e4b6df8856ffe57808bc7b07d43f222738102",
-        "message_count": 903
+        "head": "8af822fde2169559a7eea570329ff28bee205a1e8b1c586b513deef8ec92afaa",
+        "message_count": 910
       },
       "moderation": {
         "head": "8e3f453734bfe3096f4b1a838e03aa424179a748ab9b8f0ae4d0a6cb6ac8a744",
@@ -137,5 +137,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "fd16508a540d11c11f1421f01b841dade70cf45adb26a53e4d0a73579e13ea6b949bd5f83449a44dc4257b64cb703d0931a49e9488ec07dc897a46c509473b05"
+  "signature_hex": "851422b1d7e66df7caae36355114d7a5192f0b3fc825f932517dd679c524a1a9b15cd7e4bcfb25448218aa6faec9db9897a607f55969b6c01e89d7760058470d"
 }
