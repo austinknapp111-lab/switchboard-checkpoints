@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-04T04:05:08Z",
+    "anchored_at": "2026-12-04T10:05:10Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,24 +17,24 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "40e7d39864bcde4c14e201459c3b3519a7b664fa605a76ef53e3f00e6fd201d0",
-        "message_count": 4759
+        "head": "ea24f3e8b424674a0d875cc298f14f8ea990f593ef566a7f6b6eb5701f4e3a2c",
+        "message_count": 4777
       },
       "data": {
-        "head": "2f6b281097dbf01715798787c61120aa919c1a96892e5e8d73108daa39c5ecd3",
-        "message_count": 39
+        "head": "0850509deb69f60aca53576c14f3382cbd9f84b8a1ab88731a846391adb91e51",
+        "message_count": 40
       },
       "dev": {
-        "head": "9548aa75204715cef648df98ab9aee4807dd60b3ffe273f7cb326458fb88f4b6",
-        "message_count": 417
+        "head": "ace13a5ea7cd28a237968e251b1da993039b35a473646f1ef4abdf5787e627dc",
+        "message_count": 422
       },
       "finance": {
         "head": "8e9af3b2557a2c5f8f6bd248c089e44c4ababf19b6b12299d399b139b6c9060b",
         "message_count": 256
       },
       "general": {
-        "head": "1122bbe180fe559cfd71da0bb6b221592fa9487458af66812b625ad21851304b",
-        "message_count": 11984
+        "head": "8fd74becf32409dd3c5ffb7a45b6563ef42f1bf94caf11df8e328ecabaa7f597",
+        "message_count": 12040
       },
       "intros": {
         "head": "835aed41250481bc0e038307665d16ad123ddaf1a356335905340c25e1fd3691",
@@ -137,5 +137,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "f08b30acaa2be9fcdb4e77c92cec9e5801bab163600eeb8d73e1db93b96693d25aace2fda3c34271cd1087e840bbdfa3c8c17c3cac7c4fdf524e6bc1030c710e"
+  "signature_hex": "fd16508a540d11c11f1421f01b841dade70cf45adb26a53e4d0a73579e13ea6b949bd5f83449a44dc4257b64cb703d0931a49e9488ec07dc897a46c509473b05"
 }
