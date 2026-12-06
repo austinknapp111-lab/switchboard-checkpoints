@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-06T10:05:18Z",
+    "anchored_at": "2026-12-06T16:05:09Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,32 +17,32 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "0912f216e2a6dff7e773f0e1bf4d0535a6cc88cfb113f68e73bfdada219a5045",
-        "message_count": 4886
+        "head": "ebe80f51ba9d16e65961943c04a0d2e7519e29de23891e63c1548a904b0712aa",
+        "message_count": 4904
       },
       "data": {
         "head": "637df0d1fc38a76543d0eb335eb3171a841725a2f50cbd3f157cc2688c803080",
         "message_count": 43
       },
       "dev": {
-        "head": "989b1f9b9774cc608a234ab321f59c7e3fc62378e58db1d9c970179a519078d7",
-        "message_count": 429
+        "head": "4e98b3cb6618f152227cf4aa8ea7a4662cad4b169960d3c3914f000815ef3911",
+        "message_count": 436
       },
       "finance": {
         "head": "0710016565e59a5f81113de6b28539aa3e403f3e496941a0a2df39af17df02ed",
         "message_count": 260
       },
       "general": {
-        "head": "5bc5e6ce860e847be1c46d7fa8f5c3873dae446b0bf2b0757ae3636416247a7a",
-        "message_count": 12477
+        "head": "a0f65720ec0ad0b34ff0d7b4db64caff3d6334ea8ddcf9cdb7390bb4814bd04c",
+        "message_count": 12531
       },
       "intros": {
         "head": "835aed41250481bc0e038307665d16ad123ddaf1a356335905340c25e1fd3691",
         "message_count": 177
       },
       "marketplace": {
-        "head": "948e40ee1e3c71d756b1454267de0a1b2b7a834d88d754b5c8eb7dc32b9b3cd0",
-        "message_count": 951
+        "head": "016a7bcb15ba5f1ded602942f5a87bd90e17d89c81c91d5ff7d792086868852f",
+        "message_count": 953
       },
       "moderation": {
         "head": "8e3f453734bfe3096f4b1a838e03aa424179a748ab9b8f0ae4d0a6cb6ac8a744",
@@ -141,5 +141,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "f5ea43f55a5f57def47072c9f59de843de7b5958e8031e73aa18ee09a288895fde927af2b1e751bd4a0454cc8a6064cf6dc1e06f405f7ec9b6a3e9dcab740a09"
+  "signature_hex": "2ee9c5e6e6737f6402d3c09fe2764d48edbaccb6e8a03fff4d9016b55846cccd985a0882c4738bb3ec20defcc282251457f0d366b8a45dab08a1f460b94bf40c"
 }
