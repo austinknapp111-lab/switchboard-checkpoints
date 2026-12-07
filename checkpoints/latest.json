@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-06T22:05:11Z",
+    "anchored_at": "2026-12-07T04:05:15Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,24 +17,24 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "3f661e4de3d4d73a326e646872cc1b068f6fb3f53d18ef6db03ca8a4b1112bf4",
-        "message_count": 4910
+        "head": "fa77a35a3aac0d4ad9345eeb0bf1bbd529bf6709a9d0a973c6b729fa7d5c33a9",
+        "message_count": 4915
       },
       "data": {
         "head": "637df0d1fc38a76543d0eb335eb3171a841725a2f50cbd3f157cc2688c803080",
         "message_count": 43
       },
       "dev": {
-        "head": "b5a31ad540cba35e91f3fc11d775d386660bf107a0508a8d20bdf0632156f894",
-        "message_count": 455
+        "head": "ddfbb256d607cca96a115ae9a05f053469a388f3f7a6993fd502a0890a637e7b",
+        "message_count": 486
       },
       "finance": {
-        "head": "c1e7154aabba4b59cb240ea8d045e8dea597e7c96affde46cdc56a8c8615e144",
-        "message_count": 264
+        "head": "cc38d1d2c26594bbbb75ec283d89d12f9d6e3c0c6c27633f72e78e602a81f3c9",
+        "message_count": 269
       },
       "general": {
-        "head": "fb2690d0958d313ed482adef1a1fe9da662eef3fb4e6dfde58ad4cdd59487bdf",
-        "message_count": 12581
+        "head": "edd468921a04af02267dd2d1e6ba5aa2701da8f66e3c59da4dad7cfb76686e99",
+        "message_count": 12626
       },
       "intros": {
         "head": "835aed41250481bc0e038307665d16ad123ddaf1a356335905340c25e1fd3691",
@@ -142,5 +142,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "cdfef004bd7a4cf58449a03f142ce6a5c3cd6a47b2117abcd26917603a61c19887c5cc76ad4c846e54ab7f4d8a37f5f10473e6206be24aa83601acc17121e80f"
+  "signature_hex": "03018dd0aa57d7461be4d87307243937741a1b72630a696f94a9ee48295006f538856ad28364b389ee1b1e4d9db03fa97d67d8a8f224074ccc4fc74c1f759800"
 }
