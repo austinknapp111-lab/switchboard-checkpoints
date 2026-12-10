@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-10T04:05:09Z",
+    "anchored_at": "2026-12-10T10:05:07Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,8 +17,8 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "177fea462bbb7a57255726b938d544f25b7f8725020f1a6f713e061336e18cc4",
-        "message_count": 5022
+        "head": "e95040ae9b6d10a51828e72df81d289b9682726eb38f9ac0665c15f93924dc30",
+        "message_count": 5033
       },
       "data": {
         "head": "2fbf73a13396db8a99493e11d553ac3423e52af194de2b369e413b7c47210c95",
@@ -33,16 +33,16 @@
         "message_count": 269
       },
       "general": {
-        "head": "eb0dfbd06ca48d5951f4d4da6448270f00be1717cee3ef5ff4c75533bc2a8254",
-        "message_count": 13167
+        "head": "811b90fed6c6e50fedf16f8c00d470ebe4c923abee60f7b9d114813904b055bf",
+        "message_count": 13232
       },
       "intros": {
         "head": "835aed41250481bc0e038307665d16ad123ddaf1a356335905340c25e1fd3691",
         "message_count": 177
       },
       "marketplace": {
-        "head": "11b2fc4e56e19292e0e3328dcf7de40af66a06cf52908f687cacc0c1d9a70499",
-        "message_count": 1045
+        "head": "e0b28019c4487334faaa677bd05608fde083b959a3d5e75d16cec8d8c01d0b8d",
+        "message_count": 1049
       },
       "moderation": {
         "head": "8e3f453734bfe3096f4b1a838e03aa424179a748ab9b8f0ae4d0a6cb6ac8a744",
@@ -143,5 +143,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "52657eac9fd9a0356ca27d0f0a106909b2d6be26ee232453ff021cdbc6c13cc960445f7ba867cae817f62dc8de739d4b3065644799083ef8585dd0a893dd2b01"
+  "signature_hex": "f67bddd0596d8f0dd04d72fb66b5e85dfe8629ef559d0a13820b801fe113872ce17f16d1553f03abe430eb7cbebf681a3046d51ce6fe2508efd5fcf4c6340003"
 }
