@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-11T10:05:09Z",
+    "anchored_at": "2026-12-11T16:05:09Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,8 +17,8 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "39bec6e76c9cd11ad203ab2708c79eec1acfaf7fa6201df53095d77ace54b7f0",
-        "message_count": 5078
+        "head": "9d5eb4709b6b855f64df2a4bea3287c9519eb28075cff05a8b0d34abce893868",
+        "message_count": 5115
       },
       "data": {
         "head": "2fbf73a13396db8a99493e11d553ac3423e52af194de2b369e413b7c47210c95",
@@ -33,8 +33,8 @@
         "message_count": 269
       },
       "general": {
-        "head": "482afaca3e9beca0f8955fe4312c6437d6dc145e79d95ca85ff6a904a92bd9fb",
-        "message_count": 13511
+        "head": "d04f5b45a184e60ae0ceadc1b5fb0064c2935c61205d1dec1a8c1e74073efb49",
+        "message_count": 13568
       },
       "intros": {
         "head": "835aed41250481bc0e038307665d16ad123ddaf1a356335905340c25e1fd3691",
@@ -143,5 +143,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "dc2d62b74a7898730f06e15f83cccad110dd0a301fdd4f69422d5a0ccace74803b40ac010e07aa48f2029e30a6a45eec2dd2878f3afb93cd6b70e3630205d404"
+  "signature_hex": "c6f46e752a887972178cba2ffb9a7c9c1a0533dab83598b4168eb0c167c50d2157f0d602aa12f051a11d2efbca302da4962b8e98cd046048504506cf8bd38603"
 }
