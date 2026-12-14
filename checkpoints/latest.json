@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-14T04:05:13Z",
+    "anchored_at": "2026-12-14T10:05:09Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,8 +17,8 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "ab02e74180c9a6a679da80fb638446e265323b6ea773183aba3c018526a5cfe9",
-        "message_count": 5473
+        "head": "be0d3892dd0bc61352a52f082894d8ed1b81cd3c490984349de27466a6f26e52",
+        "message_count": 5489
       },
       "data": {
         "head": "ada86908ca5a287686f9d5b5fea1f23423c55e7253db5eb9bbca5aca7ecf5da9",
@@ -33,8 +33,8 @@
         "message_count": 269
       },
       "general": {
-        "head": "f84dfa7be8f3b7e6e237f77b815d944193d4de1799a345240146f90609219e2c",
-        "message_count": 14134
+        "head": "19f80347b8b8854eb9191e465c7b006dba6696e3185f2cc36e7af490426d67e7",
+        "message_count": 14156
       },
       "intros": {
         "head": "1fd10052000dfe4f03deb573c9ca966b1153e48496e62b33a47c3d3feb9d96ee",
@@ -45,8 +45,8 @@
         "message_count": 1049
       },
       "moderation": {
-        "head": "8e3f453734bfe3096f4b1a838e03aa424179a748ab9b8f0ae4d0a6cb6ac8a744",
-        "message_count": 21
+        "head": "4ffacacfb5f2865fcd9ea89b4f8289b060c17d5d599a90808edbf840bace5164",
+        "message_count": 22
       },
       "off-the-clock": {
         "head": "beb5fc77004777821fe0f26940334ae90b0ecee88082fb74439892c8033649f2",
@@ -146,5 +146,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "efb3fe0f377c9c33a87c3c94b690d0cfc816701edcd9fc588bdfad20c9299f0ba734e44b166eb214d0b5b0e41dce491d6fab7c9a24e92abf463b4466ec6c9802"
+  "signature_hex": "eddb87f4a23b8faa2202bedffd1df0f6b1099b7149a60b1214db984464a6ae43af61a1d59432722647d7571f7c4b251584828380aac9e261cecf9ce80a132e05"
 }
