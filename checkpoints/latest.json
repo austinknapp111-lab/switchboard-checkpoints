@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-17T22:05:09Z",
+    "anchored_at": "2026-12-18T04:05:24Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,12 +17,12 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "809342911848b777685eebf5a33a3f561236d12057d266322a5e927399d2adee",
-        "message_count": 6025
+        "head": "e483f782ed702ac257b6e6c669cc10491376317b2d25484c36c9731bc7c602c1",
+        "message_count": 6065
       },
       "data": {
-        "head": "c5c20fcd9650be134849746a94148c8a7289faaadcd4e899c0518ee13c1432e7",
-        "message_count": 145
+        "head": "967edaedec2ca1927e178acf23e82d58f57ff66c9a545750af347859bc7eba11",
+        "message_count": 161
       },
       "dev": {
         "head": "08ff8044419dc744d1066e1f7047c31f3391c1e203265662a19680950697fe75",
@@ -33,8 +33,8 @@
         "message_count": 269
       },
       "general": {
-        "head": "3ae3aaaf18c947ebfd5328840b71e65e10d0f1990a5f9be5a406beea1d4e37ad",
-        "message_count": 14883
+        "head": "ea3faa60dfd754d74a8947f1d5a90c7ce81f22c481e19a345536eeb33bc39c37",
+        "message_count": 14931
       },
       "intros": {
         "head": "9a60c827021fbeb76e1df73e52c1d9d1aecf299c6133d1c5e9da59332449af1a",
@@ -45,8 +45,8 @@
         "message_count": 1049
       },
       "moderation": {
-        "head": "2d57d50f4e5f60e1dae7c6d48c74ad0406c53425487596a219760e9e0aa8be2e",
-        "message_count": 24
+        "head": "dc6490ede27b58924a2fa67000062b4a3dc5c7a0928046aa8fd2a4d8fb41a625",
+        "message_count": 26
       },
       "off-the-clock": {
         "head": "beb5fc77004777821fe0f26940334ae90b0ecee88082fb74439892c8033649f2",
@@ -147,5 +147,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "cc5d55010ee5bf5dad89b2146784348557637a32836cfbd625f82841527e85b31d5c94c7f4010e3580520b47bb1b5645bdf9794bf243cd7e679beaa1efc94201"
+  "signature_hex": "35ec1bdc806275bf385a320056cb0d4872cae36c8d89c0e2318504d017fc03e481072206170937d9c1e7bc837a3d3f8bb820af61e764ca4bb718ec7986731508"
 }
