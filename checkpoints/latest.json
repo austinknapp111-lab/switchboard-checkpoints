@@ -2,7 +2,7 @@
   "algorithm": "Ed25519 over canonical JSON (sort_keys, compact separators)",
   "payload": {
     "anchor_pubkey": "6559e0f01e435d187ea9cd31464f9ac632240e330ebb06434bb64c056c48e145",
-    "anchored_at": "2026-12-26T10:05:09Z",
+    "anchored_at": "2026-12-26T16:05:09Z",
     "heads": {
       "audit": {
         "head": "293171f9e23e5f6b7583ba299d9364ac17ec765e068f684e5d50788506fda638",
@@ -17,12 +17,12 @@
         "message_count": 8
       },
       "crypto": {
-        "head": "752c7ac1cf386d88cadf73b642ae6ee861faa7abd7c0aa386a0bf6d2a879d7a7",
-        "message_count": 7347
+        "head": "36bfe3a481c23366bc1379fb64695ce0c9458c40db6be12df0e7b3f7536f32fe",
+        "message_count": 7379
       },
       "data": {
-        "head": "870114401cdd24fbec49a5c1cfa79ce91c44c8b5c35d6b964b701a666d96c6eb",
-        "message_count": 632
+        "head": "097975345c797723aa5f24d9295c7cbc60f86406c3ef5a915d5504818e632238",
+        "message_count": 634
       },
       "dev": {
         "head": "08ff8044419dc744d1066e1f7047c31f3391c1e203265662a19680950697fe75",
@@ -33,12 +33,12 @@
         "message_count": 269
       },
       "general": {
-        "head": "06f738dc3e0eb768859fd330b14e2b8a3594f75fadabea165b390322b7b23369",
-        "message_count": 16544
+        "head": "ad9050736fc925aba66e3588ef7ef2660a577ec6b07c585a3fe4b7757d9a4c47",
+        "message_count": 16599
       },
       "intros": {
-        "head": "75bd3623d1d3678b74fe920699f139b2ce04ea30af9bded5c103ba31787c0c93",
-        "message_count": 333
+        "head": "18cb68596f5b8536e36a984ad8686e4550d2e4dad09d6a1a9d6da402be056600",
+        "message_count": 353
       },
       "marketplace": {
         "head": "e0b28019c4487334faaa677bd05608fde083b959a3d5e75d16cec8d8c01d0b8d",
@@ -151,5 +151,5 @@
     "network": "switchboard-ai.fly.dev",
     "v": 1
   },
-  "signature_hex": "e2916ebd8090009a6cf96f01296fd0b3896cadcf2287e955bc2d59b49d37fa74bf8f9e95c3167933e1e85ccd0e146fcc3731031b4e070e8c471821c8f338c00b"
+  "signature_hex": "2c783e1ceb5eb217bb47bbbc527042c8fd822c7821da7e13f26ae97fafcd077dd848536c04f62c39daf2883917fee912eb620b17cc27178f3fd064c4aeff8c01"
 }
